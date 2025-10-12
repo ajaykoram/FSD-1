@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thumbnail Image Gallery</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f5f5f5;
+      margin: 30px;
+      text-align: center;
+    }
+    h1 {
+      color: #333;
+      margin-bottom: 20px;
+    }
+    .gallery {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+    .gallery a {
+      text-decoration: none;
+    }
+    .gallery img {
+      width: 100px;
+      height: 100px;
+      border-radius: 8px;
+      border: 2px solid #ccc;
+      object-fit: cover;
+      transition: transform 0.3s, border-color 0.3s;
+    }
+    .gallery img:hover {
+      transform: scale(1.1);
+      border-color: #007bff;
+    }
+    p {
+      color: #555;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Thumbnail Image Gallery</h1>
+  <p>Click on any thumbnail below to view the full-sized image.</p>
+
+  <div class="gallery">
+    <!-- Thumbnail 1 -->
+    <a href="https://images-porsche.imgix.net/-/media/0683EEF17ADA4D6ABAA276C65235E96C_29BC6C3357784A859B8A0E4B36EE15F8_CZ25W14IX0010-911-carrera-4-gts-side?w=2400&q=45&crop=faces%2Centropy%2Cedges&auto=format" target="_blank">
+      <img src="https://static.vecteezy.com/system/resources/thumbnails/020/500/851/small_2x/porsche-logo-brand-car-symbol-name-black-design-german-automobile-illustration-free-vector.jpg" alt="Car 1">
+    </a>
+
+    <!-- Thumbnail 2 -->
+    <a href="https://imgd-ct.aeplcdn.com/664x415/n/cw/ec/199167/3-series-lwb-right-front-three-quarter.jpeg?isig=0&q=80" target="_blank">
+      <img src="https://blog.logomaster.ai/hs-fs/hubfs/bmw-logo-1997.jpg?width=672&height=454&name=bmw-logo-1997.jpg" alt="Car 2">
+    </a>
+
+    <!-- Thumbnail 3 -->
+    <a href="https://arctictrucks.com/uk/wp-content/uploads/sites/10/2021/02/20210121HILUX-INVINCIBLE-AT35-side.jpg" target="_blank">
+      <img src="https://cdn.mos.cms.futurecdn.net/WpcTavg99b5XpK6STzSLZ8-1200-80.jpg.webp" alt="Car 3">
+    </a>
+
+    <!-- Thumbnail 4 -->
+    <a href="https://www.motorbiscuit.com/wp-content/uploads/2023/04/blue-2022-Volkswagen-Arteon-luxury-liftback-sedan-side-profile.jpg" target="_blank">
+      <img src="https://m.atcdn.co.uk/ect/media/w1224/1df2a327c62e44cea9317cb8d6434e8b.jpg" alt="Car 4">
+    </a>
+
+    <!-- Thumbnail 5 -->
+    <a href="https://www.latercera.com/resizer/v2/7JRTNCLM4NCZTGMOLCUFOEB534.png?auth=9ba7be4bbcdc0e193cd3857c361a7971b5fed3388c0adb0b2faf106c6be56947&smart=true&width=800&height=450&quality=70" target="_blank">
+      <img src="https://i.pinimg.com/736x/97/d4/ed/97d4edf92fc19bcd5311d8b4e6319499.jpg" alt="Car 5">
+    </a>
+  </div>
+
+</body>
+</html>
